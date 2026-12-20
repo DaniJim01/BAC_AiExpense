@@ -1,0 +1,5 @@
+{
+  "UiPath.GSuite.Activities": "3.13.10",
+  "UiPath.System.Activities": "26.12.0",
+  "UiPath.WebAPI.Activities": "2.6.0-preview"
+}

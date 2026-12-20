@@ -1,0 +1,6 @@
+{
+  "Name": "Bac_AiExpenseControl",
+  "ProjectType": "Process",
+  "Description": "A automation to save expenses from gmail to an excel",
+  "MainFile": "Main.xaml"
+}

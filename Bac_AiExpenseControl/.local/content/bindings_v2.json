@@ -1,0 +1,101 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Email List",
+      "activityId": "GetEmailListConnections_1",
+      "resource": "Connection",
+      "key": "c1a4e7f4-fcb4-45c7-9fc0-3d5a586c18fc",
+      "id": "Connectionc1a4e7f4-fcb4-45c7-9fc0-3d5a586c18fcc1a4e7f4-fcb4-45c7-9fc0-3d5a586c18fcFalse",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "c1a4e7f4-fcb4-45c7-9fc0-3d5a586c18fc",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-gmail",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Get Email List",
+      "activityId": "GetEmailListConnections_1",
+      "resource": "Property",
+      "key": "c1a4e7f4-fcb4-45c7-9fc0-3d5a586c18fc.Get Email List",
+      "id": "Propertyc1a4e7f4-fcb4-45c7-9fc0-3d5a586c18fc.Get Email ListAll MailFalseAll MailFalse",
+      "value": {
+        "ParentFolders[*].Name": {
+          "defaultValue": "All Mail",
+          "isExpression": false,
+          "displayName": "Email folder or label",
+          "description": "The folder or label to get email messages from"
+        },
+        "ParentFolders[*].ID": {
+          "defaultValue": "All Mail",
+          "isExpression": false,
+          "displayName": "Email folder or label",
+          "description": "The folder or label to get email messages from"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Get Email List",
+        "ObjectName": "NormalizedMessage",
+        "DisplayLabel": "ParentFolders[*].Name",
+        "ParentResourceKey": "Connection.c1a4e7f4-fcb4-45c7-9fc0-3d5a586c18fc"
+      }
+    },
+    {
+      "activityDisplayName": "Write Row",
+      "activityId": "WriteRowConnections_1",
+      "resource": "Connection",
+      "key": "2fee8dc6-ac4e-4e55-a717-49c5b01a4fb1",
+      "id": "Connection2fee8dc6-ac4e-4e55-a717-49c5b01a4fb12fee8dc6-ac4e-4e55-a717-49c5b01a4fb1False",
+      "value": {
+        "ConnectionId": {
+          "defaultValue": "2fee8dc6-ac4e-4e55-a717-49c5b01a4fb1",
+          "isExpression": false,
+          "displayName": "Connection",
+          "description": "The connection to be used"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2",
+        "Connector": "uipath-google-sheets",
+        "UseConnectionService": "True"
+      }
+    },
+    {
+      "activityDisplayName": "Write Row",
+      "activityId": "WriteRowConnections_1",
+      "resource": "Property",
+      "key": "2fee8dc6-ac4e-4e55-a717-49c5b01a4fb1.Write Row",
+      "id": "Property2fee8dc6-ac4e-4e55-a717-49c5b01a4fb1.Write RowExpenseTrackerFalsehttps://docs.google.com/spreadsheets/d/1tsKV0-A-wscQTEff7kHr4C2spzIdu5v2axORt3sCkgA/edit?usp=drivesdkFalse",
+      "value": {
+        "FullName": {
+          "defaultValue": "ExpenseTracker",
+          "isExpression": false,
+          "displayName": "Spreadsheet",
+          "description": "The Google spreadsheet file to use"
+        },
+        "ID": {
+          "defaultValue": "https://docs.google.com/spreadsheets/d/1tsKV0-A-wscQTEff7kHr4C2spzIdu5v2axORt3sCkgA/edit?usp=drivesdk",
+          "isExpression": false,
+          "displayName": "Spreadsheet URL or ID",
+          "description": "The URL or ID of the spreadsheet of interest"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.1",
+        "ActivityName": "Write Row",
+        "ObjectName": "CuratedFile",
+        "DisplayLabel": "FullName",
+        "ParentResourceKey": "Connection.2fee8dc6-ac4e-4e55-a717-49c5b01a4fb1"
+      }
+    }
+  ]
+}
