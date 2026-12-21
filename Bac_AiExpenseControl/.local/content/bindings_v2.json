@@ -2,6 +2,26 @@
   "version": "2.0",
   "resources": [
     {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_1",
+      "resource": "asset",
+      "key": "danieljimenez160406@gmail.com's workspace.GeminiApiKey",
+      "id": "assetdanieljimenez160406@gmail.com's workspace.GeminiApiKeydanieljimenez160406@gmail.com's workspaceFalseGeminiApiKeyFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "danieljimenez160406@gmail.com's workspace",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "GeminiApiKey",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
       "activityDisplayName": "Get Email List",
       "activityId": "GetEmailListConnections_1",
       "resource": "Connection",

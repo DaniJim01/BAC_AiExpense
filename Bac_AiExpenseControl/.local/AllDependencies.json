@@ -17805,9 +17805,9 @@
     "restore": {
       "projectUniqueName": "Bac_AiExpenseControl",
       "projectName": "Bac_AiExpenseControl",
-      "projectPath": "C:\\Automation\\BAC_AiExpenseProyect\\Bac_AiExpenseControl\\.local",
+      "projectPath": "C:\\Automation\\BAC_AiExpenseProyect\\BAC_AiExpense\\Bac_AiExpenseControl\\.local",
       "packagesPath": "C:\\Users\\Main\\.nuget\\packages\\",
-      "outputPath": "C:\\Automation\\BAC_AiExpenseProyect\\Bac_AiExpenseControl\\.local",
+      "outputPath": "C:\\Automation\\BAC_AiExpenseProyect\\BAC_AiExpense\\Bac_AiExpenseControl\\.local",
       "UsingMicrosoftNETSdk": false,
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -17835,7 +17835,7 @@
             "version": "[2.6.0-preview, 2.6.0-preview]"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\UiPathPlatform\\Studio\\27.0.208-cloud.26903\\PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\UiPathPlatform\\Studio\\27.0.208-cloud.26908\\PortableRuntimeIdentifierGraph.json"
       }
     },
     "runtimes": {
